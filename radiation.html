@@ -1,0 +1,167 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Radiation | Physics Project Wiki</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            display: flex;
+            color: #333;
+            background-color: #f4f7f6;
+        }
+
+        /* Sidebar Navigation */
+        nav {
+            width: 250px;
+            background: #2c3e50;
+            color: white;
+            height: 100vh;
+            position: fixed;
+            padding: 20px;
+        }
+
+            nav h2 {
+                font-size: 1.1rem;
+                border-bottom: 1px solid #5d6d7e;
+                padding-bottom: 10px;
+            }
+
+            nav ul {
+                list-style: none;
+                padding: 0;
+            }
+
+                nav ul li {
+                    margin: 10px 0;
+                }
+
+                    nav ul li a {
+                        color: #ecf0f1;
+                        text-decoration: none;
+                    }
+
+        /* Sub-menu tree line remains blue for contrast, or change to #27ae60 */
+        .sub-menu {
+            padding-left: 20px;
+            border-left: 2px solid #27ae60;
+            margin-left: 10px;
+        }
+
+        /* Main Content */
+        main {
+            margin-left: 290px;
+            padding: 40px;
+            max-width: 850px;
+            background: white;
+            min-height: 100vh;
+            box-shadow: -5px 0 15px rgba(0,0,0,0.05);
+        }
+
+        h1 {
+            color: #2c3e50;
+            border-bottom: 3px solid #27ae60; /* Changed to Green */
+            padding-bottom: 10px;
+        }
+
+        h2 {
+            color: #1e8449; /* Changed to Dark Green */
+            margin-top: 30px;
+            border-left: 5px solid #27ae60; /* Changed to Green */
+            padding-left: 15px;
+        }
+
+        .section-box {
+            border: 1px solid #ddd;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+            background: #fff;
+        }
+
+        .result-card {
+            background: #f1f9f5; /* Light mint background */
+            border: 2px dashed #27ae60; /* Changed to Green */
+            padding: 20px;
+            text-align: center;
+            font-size: 1.2rem;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+
+        th, td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: left;
+        }
+
+        th {
+            background: #27ae60; /* Changed to Green */
+            color: white;
+        }
+
+        .signature-line {
+            border-bottom: 1px solid #333;
+            width: 100px;
+            display: inline-block;
+            height: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <h2>2025-26 F.3 Physics Project Wiki</h2>
+        <ul>
+            <li><a href="index.html">🏠 Home</a></li>
+            <li><a href="proposal.html">Proposal Guideline</a></li>
+            <li><a href="reflection.html">Reflection Guideline</a></li>
+            <li class="parent-item">
+                <span>Means of Heat Transfer</span>
+                <ul class="sub-menu">
+                    <li><a href="conduction.html">Conduction</a></li>
+                    <li><a href="convection.html">Convection</a></li>
+                    <li><a href="radiation.html"style="font-weight:bold; color:#27ae60;">Radiation</a></li>
+                </ul>
+            </li>
+        </ul>
+    </nav>
+
+    <main>
+        <h1>Heat Transfer by Radiation</h1>
+
+        <section class="theory-box">
+            <h2>The Science of Radiation</h2>
+            <p>
+                <strong>Thermal Radiation</strong> (mainly Infrared radiation) is unique because it does not require a medium (like air or a solid) to travel. It moves through electromagnetic waves.
+            </p>
+            <ul>
+                <li><strong>Emission:</strong> Every object with a temperature above absolute zero emits radiation. The hotter the object, the more it radiates.</li>
+                <li><strong>Absorption and Reflection:</strong> When radiation hits a surface, it is either absorbed, reflected, or transmitted.</li>
+                <li><strong>Surface Properties:</strong> <span class="highlight">Dull, black surfaces</span> are the best absorbers and emitters. <span class="highlight">Shiny, silver surfaces</span> are the best reflectors and the worst emitters.</li>
+            </ul>
+        </section>
+
+        <div style="text-align: center; margin: 20px 0;">
+            <img src="radiation.png" alt="Radiation Schematic" style="max-width: 900px; border: 0.1px solid #ddd; border-radius: 8px;">
+            <p style="font-style: italic; color: #666;">Radiation: heat transfer. Source: <a href="https://thermtest.com/examples-of-radiation-heat-transfer">Examples of Radiation Heat Transfer</a></p>
+        </div>
+        <section>
+            <h2>Simulations</h2>
+            <ul>
+                <li><a href="https://explerify.com/simulator-thermal-radiation/">Thermal Radiation Simulator</a></li>
+            </ul>
+
+        </section>
+    </main>
+
+</body>
+</html>

@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Convection | Physics Project Wiki</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            display: flex;
+            color: #333;
+            background-color: #f4f7f6;
+        }
+
+        /* Sidebar Navigation */
+        nav {
+            width: 250px;
+            background: #2c3e50;
+            color: white;
+            height: 100vh;
+            position: fixed;
+            padding: 20px;
+        }
+
+            nav h2 {
+                font-size: 1.1rem;
+                border-bottom: 1px solid #5d6d7e;
+                padding-bottom: 10px;
+            }
+
+            nav ul {
+                list-style: none;
+                padding: 0;
+            }
+
+                nav ul li {
+                    margin: 10px 0;
+                }
+
+                    nav ul li a {
+                        color: #ecf0f1;
+                        text-decoration: none;
+                    }
+
+        /* Sub-menu tree line remains blue for contrast, or change to #27ae60 */
+        .sub-menu {
+            padding-left: 20px;
+            border-left: 2px solid #27ae60;
+            margin-left: 10px;
+        }
+
+        /* Main Content */
+        main {
+            margin-left: 290px;
+            padding: 40px;
+            max-width: 850px;
+            background: white;
+            min-height: 100vh;
+            box-shadow: -5px 0 15px rgba(0,0,0,0.05);
+        }
+
+        h1 {
+            color: #2c3e50;
+            border-bottom: 3px solid #27ae60; /* Changed to Green */
+            padding-bottom: 10px;
+        }
+
+        h2 {
+            color: #1e8449; /* Changed to Dark Green */
+            margin-top: 30px;
+            border-left: 5px solid #27ae60; /* Changed to Green */
+            padding-left: 15px;
+        }
+
+        .section-box {
+            border: 1px solid #ddd;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+            background: #fff;
+        }
+
+        .result-card {
+            background: #f1f9f5; /* Light mint background */
+            border: 2px dashed #27ae60; /* Changed to Green */
+            padding: 20px;
+            text-align: center;
+            font-size: 1.2rem;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+
+        th, td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: left;
+        }
+
+        th {
+            background: #27ae60; /* Changed to Green */
+            color: white;
+        }
+
+        .signature-line {
+            border-bottom: 1px solid #333;
+            width: 100px;
+            display: inline-block;
+            height: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <h2>2025-26 F.3 Physics Project Wiki</h2>
+        <ul>
+            <li><a href="index.html">🏠 Home</a></li>
+            <li><a href="proposal.html">Proposal Guideline</a></li>
+            <li><a href="reflection.html">Reflection Guideline</a></li>
+            <li class="parent-item">
+                <span>Means of Heat Transfer</span>
+                <ul class="sub-menu">
+                    <li><a href="conduction.html">Conduction</a></li>
+                    <li><a href="convection.html" style="font-weight:bold; color:#27ae60;">Convection</a></li>
+                    <li><a href="radiation.html">Radiation</a></li>
+                </ul>
+            </li>
+        </ul>
+    </nav>
+
+    <main>
+        <h1><img src="insulation.png" alt="Insulator Schematic" style="max-width: 50px; border: 0.1px solid #ddd; border-radius: 8px;"> Heat Transfer by Convection</h1>
+
+        <section class="theory-box">
+            <h2>What is Convection?</h2>
+            <p>
+                Unlike conduction, which happens through particle-to-particle contact, <strong>convection</strong> is the transfer of heat by the physical movement of a <span class="highlight">fluid</span> (a liquid or a gas).
+            </p>
+            <ul>
+                <li><strong>Heating:</strong> When air inside our container is heated, the particles move faster and take up more space. Hence the warm air expands.</li>
+                <li><strong>Rising:</strong> This warm air becomes <span class="highlight">less dense</span> than the surrounding cool air and rises.</li>
+                <li><strong>Circulation:</strong> Cooler, denser air sinks to take its place, creating a <strong>convection current</strong>.</li>
+            </ul>
+        </section>
+        <div style="text-align: center; margin: 20px 0;">
+            <img src="convection.png" alt="Convection Schematic" style="max-width: 900px; border: 0.1px solid #ddd; border-radius: 8px;">
+            <p style="font-style: italic; color: #666;">Convection: Particle Theory. Source: <a href="https://www.tes.com/teaching-resource/convection-single-page-student-notes-ks3-ks4-11042199">Convection - single page student notes</a></p>
+        </div>
+        <section>
+            <h2>Reducing Heat Transfer by Convection</h2>
+            <p>To minimizes convection:</p>
+
+            <h3>1. Eliminating Large Air Spaces</h3>
+            <p>Convection currents require space to circulate. By trapping air in tiny pockets, it prevents the air from forming large-scale currents that would otherwise carry heat from the surfaces.</p>
+
+            <h3>2. Maintaining an Airtight Seal</h3>
+            <p>If a container is not airtight, air from the surrounding will enter via convection. This will enhance heat transfer in/out the container.</p>
+        </section>
+        <section>
+            <h2>Simulations</h2>
+            <ul>
+                <li><a href="https://javalab.org/en/convection_en/">Particle Simulation of Convection</a></li>
+                <li><a href="https://javalab.org/en/room_convection_en/">Convection in the room: air conditioners and stoves</a></li>
+            </ul>
+
+        </section>
+    </main>
+
+</body>
+</html>

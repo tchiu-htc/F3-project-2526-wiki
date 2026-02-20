@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Greater Insulator | Physics Project Wiki</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            display: flex;
+            color: #333;
+            background-color: #f4f7f6;
+        }
+
+        /* Sidebar Navigation */
+        nav {
+            width: 250px;
+            background: #2c3e50;
+            color: white;
+            height: 100vh;
+            position: fixed;
+            padding: 20px;
+        }
+
+            nav h2 {
+                font-size: 1.1rem;
+                border-bottom: 1px solid #5d6d7e;
+                padding-bottom: 10px;
+            }
+
+            nav ul {
+                list-style: none;
+                padding: 0;
+            }
+
+                nav ul li {
+                    margin: 10px 0;
+                }
+
+                    nav ul li a {
+                        color: #ecf0f1;
+                        text-decoration: none;
+                    }
+
+        .sub-menu {
+            padding-left: 20px;
+            border-left: 2px solid #3498db;
+            margin-left: 10px;
+        }
+
+        /* Main Content */
+        main {
+            margin-left: 290px;
+            padding: 40px;
+            max-width: 850px;
+            background: white;
+            min-height: 100vh;
+            box-shadow: -5px 0 15px rgba(0,0,0,0.05);
+        }
+
+        h1 {
+            color: #2c3e50;
+            border-bottom: 3px solid #3498db;
+            padding-bottom: 10px;
+        }
+
+        h2 {
+            color: #2980b9;
+            margin-top: 30px;
+            border-left: 5px solid #3498db;
+            padding-left: 15px;
+        }
+
+        .section-box {
+            border: 1px solid #ddd;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+            background: #fff;
+        }
+
+        .checklist {
+            list-style: none;
+            padding: 0;
+        }
+
+            .checklist li::before {
+                content: "☐ ";
+                color: #3498db;
+                font-weight: bold;
+            }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+
+        th, td {
+            border: 1px solid #eee;
+            padding: 12px;
+            text-align: left;
+        }
+
+        th {
+            background: #3498db;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+
+<nav>
+    <h2>2025-26 F.3 Physics Project Wiki</h2>
+    <ul>
+        <li><a href="index.html">🏠 Home</a></li>
+        <li><a href="proposal.html">Proposal Guideline</a></li>
+        <li><a href="reflection.html">Reflection Guideline</a></li>
+        <li class="parent-item">
+            <span>Means of Heat Transfer</span>
+            <ul class="sub-menu">
+                <li><a href="conduction.html">Conduction</a></li>
+                <li><a href="convection.html">Convection</a></li>
+                <li><a href="radiation.html">Radiation</a></li>
+            </ul>
+        </li>
+    </ul>
+</nav>
+
+<main>
+    <h1><img src="insulation.png" alt="Insulator Schematic" style="max-width: 50px; border: 0.1px solid #ddd; border-radius: 8px;"> The Greater Insulator </h1>
+
+    <section>
+        <h2>Project Objective</h2>
+        <p>The goal of this project is to design and build a container to minimize heat transfer and keep an ice cream bar frozen for one hour. </p>
+        <p>Through this hands-on project, you will apply your understanding of the three modes of heat transfer (conduction, convection, and radiation) to create an effective device for insulation. </p>
+    </section>
+    <div style="text-align: center; margin: 20px 0;">
+        <img src="https://images.squarespace-cdn.com/content/v1/5b1576d03c3a534039ea63b5/1653509286049-JXR84SPU9839UVMR7KTD/56B7A224-B888-4822-9493-155AFD1F62EA.jpeg?format=750w" alt="56B7A224-B888-4822-9493-155AFD1F62EA.jpeg" />
+        <p style="font-style: italic; color: #666;">Heat Transfer, Source: <a href="https://www.joliecanoli.com/childrens-book-store/astrophysics-for-kids-set-book-posters">Astrophysics for Kids Packet</a></p>
+    </div>
+
+    <section class="highlight-box">
+        <h2>Key Dates</h2>
+        <ul>
+            <li><strong>Group Formation:</strong> Before 12 Feb </li>
+            <li><strong>Proposal Submission:</strong> <span class="date-badge">9-13 Mar</span> (In-class) </li>
+            <li><strong>Performance Test:</strong> <span class="date-badge">13-17 Apr</span> (In-class)</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Project Requirements & Constraints</h2>
+        <ul>
+            <li>Working in groups of 5-6 students. </li>
+            <li><strong>Size Limit:</strong> Maximum dimensions of <strong>20cm x 10cm x 10cm</strong>. </li>
+            <li><strong>Budget:</strong> Total cost must not exceed <strong>$50</strong>. </li>
+            <li><strong>Prohibited Materials:</strong> No polystyrene (Styrofoam) or commercial coolants (e.g., dry ice, chemical refrigerants). </li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Assessment Breakdown</h2>
+        <p>This project accounts for <strong>5% of your Final Grade</strong>. </p>
+        <table>
+            <thead>
+                <tr>
+                    <th>Category </th>
+                    <th>Weight </th>
+                    <th>Criteria </th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Proposal</td>
+                    <td>40%</td>
+                    <td>Quality of design sketches and scientific rationale for design/material choices.</td>
+                </tr>
+                <tr>
+                    <td>Performance</td>
+                    <td>40%</td>
+                    <td>Effectiveness in preventing the ice cream from melting (measured by mass of liquid). </td>
+                </tr>
+                <tr>
+                    <td>Reflection</td>
+                    <td>10%</td>
+                    <td>Analysis of results, lessons learned, and identified sources of error.</td>
+                </tr>
+                <tr>
+                    <td>Design</td>
+                    <td>10%</td>
+                    <td>Aesthetic appeal and craftsmanship of the insulator.</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section>
+        <h2>The Testing Process</h2>
+        <p>On the test-run date, one ice cream bar will be placed inside our insulator for about one hour.  Afterward, the mass of any melted liquid will be measured.  A lower mass indicates superior insulation performance. </p>
+    </section>
+</main>
+
+</body>
+</html>

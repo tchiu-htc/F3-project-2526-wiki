@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proposal Guidelines | Physics Project Wiki</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            display: flex;
+            color: #333;
+            background-color: #f4f7f6;
+        }
+
+        /* Sidebar Navigation */
+        nav {
+            width: 250px;
+            background: #2c3e50;
+            color: white;
+            height: 100vh;
+            position: fixed;
+            padding: 20px;
+        }
+
+            nav h2 {
+                font-size: 1.1rem;
+                border-bottom: 1px solid #5d6d7e;
+                padding-bottom: 10px;
+            }
+
+            nav ul {
+                list-style: none;
+                padding: 0;
+            }
+
+                nav ul li {
+                    margin: 10px 0;
+                }
+
+                    nav ul li a {
+                        color: #ecf0f1;
+                        text-decoration: none;
+                    }
+
+        .sub-menu {
+            padding-left: 20px;
+            border-left: 2px solid #3498db;
+            margin-left: 10px;
+        }
+
+        /* Main Content */
+        main {
+            margin-left: 290px;
+            padding: 40px;
+            max-width: 850px;
+            background: white;
+            min-height: 100vh;
+            box-shadow: -5px 0 15px rgba(0,0,0,0.05);
+        }
+
+        h1 {
+            color: #2c3e50;
+            border-bottom: 3px solid #3498db;
+            padding-bottom: 10px;
+        }
+
+        h2 {
+            color: #2980b9;
+            margin-top: 30px;
+            border-left: 5px solid #3498db;
+            padding-left: 15px;
+        }
+
+        .section-box {
+            border: 1px solid #ddd;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+            background: #fff;
+        }
+
+        .checklist {
+            list-style: none;
+            padding: 0;
+        }
+
+            .checklist li::before {
+                content: "☐ ";
+                color: #3498db;
+                font-weight: bold;
+            }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+
+        th, td {
+            border: 1px solid #eee;
+            padding: 12px;
+            text-align: left;
+        }
+
+        th {
+            background: #3498db;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <h2>2025-26 F.3 Physics Project Wiki</h2>
+        <ul>
+            <li><a href="index.html">🏠 Home</a></li>
+            <li><a href="proposal.html">Proposal Guideline</a></li>
+            <li><a href="reflection.html">Reflection Guideline</a></li>
+            <li class="parent-item">
+                <span>Means of Heat Transfer</span>
+                <ul class="sub-menu">
+                    <li><a href="conduction.html">Conduction</a></li>
+                    <li><a href="convection.html">Convection</a></li>
+                    <li><a href="radiation.html">Radiation</a></li>
+                </ul>
+            </li>
+        </ul>
+    </nav>
+
+    <main>
+        <h1><img src="insulation.png" alt="Insulator Schematic" style="max-width: 50px; border: 0.1px solid #ddd; border-radius: 8px;"> Project Proposal Requirements</h1>
+        <p>The proposal is worth <strong>40%</strong> of the project grade. It must be submitted between <strong>9-13 March</strong>. It should not exceed 8 pages of A4 paper. Use of AI is allowed, and in fact encouraged. </p>
+
+        <div class="section-box">
+            <h2>0. Cover Page & Group Info</h2>
+            <p>You may design a cover page for aesthetic reason.</p>
+            <p>And then your first page must clearly state:</p>
+            <ul class="checklist">
+                <li>Group Name/Number</li>
+                <li>Members: Full names and Class Numbers of all 5-6 members.</li>
+                <li><u>VERY IMPORTANT</u>: Proposed Division of Labour</li>
+            </ul>
+        </div>
+
+        <div class="section-box">
+            <h2>1. Technical Design (Blueprint)</h2>
+            <p>Provide a detailed <strong>schematic diagram</strong> or figure of your container.</p>
+            <ul>
+                <li>Must show a cross-section view (interior) to demonstrate the design/structure of the device.</li>
+                <li>Clearly label all dimensions (must be within 20 x 10 x 10 cm).</li>
+                <li>Label every layer of material used. Also label the features for heat insulation, which you will detail in the next section. </li>
+            </ul>
+        </div>
+
+        <div class="section-box">
+            <h2>2. Scientific Rationale</h2>
+            <p>Explain <em>why</em> you included specific features. You should link your design to the three means of heat transfer:</p>
+            <table>
+                <tr>
+                    <th>Feature</th>
+                    <th>Scientific Reason</th>
+                </tr>
+                <tr>
+                    <td><strong>Design Choice</strong></td>
+                    <td>How it reduces heat transfer by <strong>Conduction/Convection/Radiation</strong>.</td>
+                </tr>
+            </table>
+        </div>
+
+        <div class="section-box">
+            <h2>3. Material Budget</h2>
+            <p>The total cost must not exceed <strong>$50</strong>. List everything you intend to use, for example:</p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Material</th>
+                        <th>Quantity</th>
+                        <th>Estimated Cost ($)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Outer Box (Cardboard)</td>
+                        <td>1 unit</td>
+                        <td>$0 (Recycled)</td>
+                    </tr>
+                    <tr>
+                        <td>Aluminum Foil</td>
+                        <td>1 roll</td>
+                        <td>$15.00</td>
+                    </tr>
+                    <tr>
+                        <td>Cotton Wool / Padding</td>
+                        <td>1 pack</td>
+                        <td>$20.00</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Total</strong></td>
+                        <td>--</td>
+                        <td><strong>$35.00</strong></td>
+                    </tr>
+                </tbody>
+            </table>
+            <p><small>*Note: Recycled materials are $0 but must still be listed.</small></p>
+        </div>
+    </main>
+
+</body>
+</html>
